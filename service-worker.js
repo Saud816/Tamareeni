@@ -1,4 +1,4 @@
-const CACHE_NAME = 'tamareeni-v4';
+const CACHE_NAME = 'tamareeni-v5';
 const ASSETS = [
   './',
   './index.html',
